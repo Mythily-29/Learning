@@ -1,0 +1,40 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  
+  <body>
+    <div class="main_container">
+      <header>
+        <h2 style="color: aliceblue; text-align: center;">CALCULATOR</h2>
+      </header>
+      <div>
+        <input type="text" id="main_input"/>
+      </div>
+      <main class="button_action">
+        <button onclick="input_box_clear()">AC</button>
+        <button onclick="remove_single_input()">x</button>
+        <button onclick="get_calc_input(this)">%</button>
+        <button onclick="get_calc_input(this)">/</button>
+        <button onclick="get_calc_input(this)">7</button>
+        <button onclick="get_calc_input(this)">8</button>
+        <button onclick="get_calc_input(this)">9</button>
+        <button onclick="get_calc_input(this)">*</button>
+        <button onclick="get_calc_input(this)">4</button>
+        <button onclick="get_calc_input(this)">5</button>
+        <button onclick="get_calc_input(this)">6</button>
+        <button onclick="get_calc_input(this)">-</button>
+        <button onclick="get_calc_input(this)">1</button>
+        <button onclick="get_calc_input(this)">2</button>
+        <button onclick="get_calc_input(this)">3</button>
+        <button onclick="get_calc_input(this)">+</button>
+        <button onclick="get_calc_input(this)">0</button>
+        <button class="enter" onclick="main_func()">Enter</button>
+      </main>
+    </div>
+  </body>
+  <script src="sample.js"></script>
+</html>

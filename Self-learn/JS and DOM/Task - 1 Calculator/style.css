@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+body{
+    font-family: "Oswald", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(218, 224, 224);
+}
+input{
+    border: 0;
+    width: 18rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 1.8rem;
+    margin-top: 0.5rem;
+}
+.main_container{
+    background-color: darkslategray;
+    width: 18rem;
+    height: 22rem;
+    border-radius: 8px;
+    padding: 1rem;
+}
+.button_action{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    column-gap: 2px;
+    row-gap: 10px;
+}
+button{
+    font-weight: 800;
+    font-size: medium;
+    border: 0px solid rgb(247, 193, 193);
+    box-shadow: 1px 2px 1px 1px;
+    width: 3.5rem;
+    height: 2rem;
+    border-radius: 3px;
+    background-color: rgb(238, 235, 232);
+}
+button:hover{
+    background-color: rgb(220, 230, 230);
+    box-shadow: 1px 2px 1px 2px;
+}
